@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 ES = {
-    "The API key was rejected. Check it, or get a free key (250 requests a month) at {link}.": "La clave de API no es válida. Revísala o consigue una gratis (250 consultas al mes) en {link}.",
+    "The API key was rejected. Check it, or get a free key (25 lookups a month) at {link}.": "La clave de API no es válida. Revísala o consigue una gratis (25 consultas al mes) en {link}.",
     "This API key is not allowed to use this service. Check your plan at {link}.": "Esta clave de API no puede usar este servicio. Revisa tu plan en {link}.",
     "Your monthly quota is used up. Upgrade your plan or add prepaid balance at {link}.": "Has agotado la cuota del mes. Mejora tu plan o añade saldo prepago en {link}.",
     "Too many requests per minute. Wait a moment and try again.": "Demasiadas consultas por minuto. Espera un momento y vuelve a intentarlo.",
@@ -50,7 +50,7 @@ ES = {
     "Quota: {remaining} requests left this month": "Cuota: quedan {remaining} consultas este mes",
     "There are no results yet.": "Todavía no hay resultados.",
     "Official cadastral parcels of {count} European countries through the {link} API.": "Parcelas catastrales oficiales de {count} países europeos a través de la API de {link}.",
-    "Get a free API key (250 requests a month)": "Consigue una clave de API gratis (250 consultas al mes)",
+    "Get a free API key (25 lookups a month)": "Consigue una clave de API gratis (25 consultas al mes)",
     "Paste an API key first. You can get a free one at {link}.": "Pega primero una clave de API. Puedes conseguir una gratis en {link}.",
     "Parcel GPS: {reference}": "Parcel GPS: {reference}",
     "Parcel GPS: {count} references": "Parcel GPS: {count} referencias",
@@ -64,7 +64,7 @@ ES = {
     "Results saved to {path}": "Resultados guardados en {path}",
     "Could not save the results: {detail}": "No se han podido guardar los resultados: {detail}",
     "Parcel GPS - cadastral parcels": "Parcel GPS - parcelas catastrales",
-    "Cadastral parcels of 29 European countries": "Parcelas catastrales de 29 países europeos",
+    "Cadastral parcels of 25 European countries": "Parcelas catastrales de 25 países europeos",
     "Map": "Mapa",
     "Satellite (Esri)": "Satélite (Esri)",
     "Street map (OpenStreetMap)": "Callejero (OpenStreetMap)",
@@ -79,7 +79,7 @@ ES = {
 }
 
 FR = {
-    "The API key was rejected. Check it, or get a free key (250 requests a month) at {link}.": "La clé d'API a été refusée. Vérifiez-la ou obtenez une clé gratuite (250 requêtes par mois) sur {link}.",
+    "The API key was rejected. Check it, or get a free key (25 lookups a month) at {link}.": "La clé d'API a été refusée. Vérifiez-la ou obtenez une clé gratuite (25 consultations par mois) sur {link}.",
     "This API key is not allowed to use this service. Check your plan at {link}.": "Cette clé d'API ne permet pas d'utiliser ce service. Vérifiez votre offre sur {link}.",
     "Your monthly quota is used up. Upgrade your plan or add prepaid balance at {link}.": "Votre quota mensuel est épuisé. Changez d'offre ou ajoutez un solde prépayé sur {link}.",
     "Too many requests per minute. Wait a moment and try again.": "Trop de requêtes par minute. Patientez un instant et réessayez.",
@@ -128,7 +128,7 @@ FR = {
     "Quota: {remaining} requests left this month": "Quota : {remaining} requêtes restantes ce mois-ci",
     "There are no results yet.": "Aucun résultat pour l'instant.",
     "Official cadastral parcels of {count} European countries through the {link} API.": "Parcelles cadastrales officielles de {count} pays européens via l'API {link}.",
-    "Get a free API key (250 requests a month)": "Obtenir une clé d'API gratuite (250 requêtes par mois)",
+    "Get a free API key (25 lookups a month)": "Obtenir une clé d'API gratuite (25 consultations par mois)",
     "Paste an API key first. You can get a free one at {link}.": "Collez d'abord une clé d'API. Vous pouvez en obtenir une gratuitement sur {link}.",
     "Parcel GPS: {reference}": "Parcel GPS : {reference}",
     "Parcel GPS: {count} references": "Parcel GPS : {count} références",
@@ -142,7 +142,7 @@ FR = {
     "Results saved to {path}": "Résultats enregistrés dans {path}",
     "Could not save the results: {detail}": "Impossible d'enregistrer les résultats : {detail}",
     "Parcel GPS - cadastral parcels": "Parcel GPS - parcelles cadastrales",
-    "Cadastral parcels of 29 European countries": "Parcelles cadastrales de 29 pays européens",
+    "Cadastral parcels of 25 European countries": "Parcelles cadastrales de 25 pays européens",
     "Map": "Carte",
     "Satellite (Esri)": "Satellite (Esri)",
     "Street map (OpenStreetMap)": "Plan (OpenStreetMap)",
@@ -157,8 +157,8 @@ FR = {
 }
 
 DE = {
-    "The API key was rejected. Check it, or get a free key (250 requests a month) at {link}.": "Der API-Schlüssel wurde abgelehnt. Prüfen Sie ihn oder holen Sie sich einen kostenlosen Schlüssel "
-    "(250 Anfragen pro Monat) unter {link}.",
+    "The API key was rejected. Check it, or get a free key (25 lookups a month) at {link}.": "Der API-Schlüssel wurde abgelehnt. Prüfen Sie ihn oder holen Sie sich einen kostenlosen Schlüssel "
+    "(25 Abfragen pro Monat) unter {link}.",
     "This API key is not allowed to use this service. Check your plan at {link}.": "Dieser API-Schlüssel darf diesen Dienst nicht nutzen. Prüfen Sie Ihren Tarif unter {link}.",
     "Your monthly quota is used up. Upgrade your plan or add prepaid balance at {link}.": "Ihr Monatskontingent ist aufgebraucht. Wechseln Sie den Tarif oder laden Sie Guthaben auf unter {link}.",
     "Too many requests per minute. Wait a moment and try again.": "Zu viele Anfragen pro Minute. Warten Sie kurz und versuchen Sie es erneut.",
@@ -208,7 +208,7 @@ DE = {
     "Quota: {remaining} requests left this month": "Kontingent: noch {remaining} Anfragen in diesem Monat",
     "There are no results yet.": "Noch keine Ergebnisse.",
     "Official cadastral parcels of {count} European countries through the {link} API.": "Amtliche Flurstücke aus {count} europäischen Ländern über die {link}-API.",
-    "Get a free API key (250 requests a month)": "Kostenlosen API-Schlüssel holen (250 Anfragen pro Monat)",
+    "Get a free API key (25 lookups a month)": "Kostenlosen API-Schlüssel holen (25 Abfragen pro Monat)",
     "Paste an API key first. You can get a free one at {link}.": "Fügen Sie zuerst einen API-Schlüssel ein. Einen kostenlosen erhalten Sie unter {link}.",
     "Parcel GPS: {reference}": "Parcel GPS: {reference}",
     "Parcel GPS: {count} references": "Parcel GPS: {count} Kennzeichen",
@@ -222,7 +222,7 @@ DE = {
     "Results saved to {path}": "Ergebnisse gespeichert in {path}",
     "Could not save the results: {detail}": "Ergebnisse konnten nicht gespeichert werden: {detail}",
     "Parcel GPS - cadastral parcels": "Parcel GPS - Flurstücke",
-    "Cadastral parcels of 29 European countries": "Flurstücke aus 29 europäischen Ländern",
+    "Cadastral parcels of 25 European countries": "Flurstücke aus 25 europäischen Ländern",
     "Map": "Karte",
     "Satellite (Esri)": "Satellit (Esri)",
     "Street map (OpenStreetMap)": "Straßenkarte (OpenStreetMap)",
@@ -237,7 +237,7 @@ DE = {
 }
 
 IT = {
-    "The API key was rejected. Check it, or get a free key (250 requests a month) at {link}.": "La chiave API è stata rifiutata. Controllala o ottienine una gratuita (250 richieste al mese) su {link}.",
+    "The API key was rejected. Check it, or get a free key (25 lookups a month) at {link}.": "La chiave API è stata rifiutata. Controllala o ottienine una gratuita (25 ricerche al mese) su {link}.",
     "This API key is not allowed to use this service. Check your plan at {link}.": "Questa chiave API non può usare questo servizio. Controlla il tuo piano su {link}.",
     "Your monthly quota is used up. Upgrade your plan or add prepaid balance at {link}.": "Hai esaurito la quota mensile. Passa a un piano superiore o aggiungi credito prepagato su {link}.",
     "Too many requests per minute. Wait a moment and try again.": "Troppe richieste al minuto. Attendi un momento e riprova.",
@@ -286,7 +286,7 @@ IT = {
     "Quota: {remaining} requests left this month": "Quota: {remaining} richieste rimaste questo mese",
     "There are no results yet.": "Ancora nessun risultato.",
     "Official cadastral parcels of {count} European countries through the {link} API.": "Particelle catastali ufficiali di {count} paesi europei tramite l'API di {link}.",
-    "Get a free API key (250 requests a month)": "Ottieni una chiave API gratuita (250 richieste al mese)",
+    "Get a free API key (25 lookups a month)": "Ottieni una chiave API gratuita (25 ricerche al mese)",
     "Paste an API key first. You can get a free one at {link}.": "Incolla prima una chiave API. Puoi ottenerne una gratuita su {link}.",
     "Parcel GPS: {reference}": "Parcel GPS: {reference}",
     "Parcel GPS: {count} references": "Parcel GPS: {count} identificativi",
@@ -300,7 +300,7 @@ IT = {
     "Results saved to {path}": "Risultati salvati in {path}",
     "Could not save the results: {detail}": "Impossibile salvare i risultati: {detail}",
     "Parcel GPS - cadastral parcels": "Parcel GPS - particelle catastali",
-    "Cadastral parcels of 29 European countries": "Particelle catastali di 29 paesi europei",
+    "Cadastral parcels of 25 European countries": "Particelle catastali di 25 paesi europei",
     "Map": "Mappa",
     "Satellite (Esri)": "Satellite (Esri)",
     "Street map (OpenStreetMap)": "Stradale (OpenStreetMap)",

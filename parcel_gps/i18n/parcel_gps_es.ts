@@ -4,8 +4,8 @@
 <context>
     <name>ParcelGps</name>
     <message>
-        <source>The API key was rejected. Check it, or get a free key (250 requests a month) at {link}.</source>
-        <translation>La clave de API no es válida. Revísala o consigue una gratis (250 consultas al mes) en {link}.</translation>
+        <source>The API key was rejected. Check it, or get a free key (25 lookups a month) at {link}.</source>
+        <translation>La clave de API no es válida. Revísala o consigue una gratis (25 consultas al mes) en {link}.</translation>
     </message>
     <message>
         <source>This API key is not allowed to use this service. Check your plan at {link}.</source>
@@ -240,8 +240,8 @@
         <translation>Parcelas catastrales oficiales de {count} países europeos a través de la API de {link}.</translation>
     </message>
     <message>
-        <source>Get a free API key (250 requests a month)</source>
-        <translation>Consigue una clave de API gratis (250 consultas al mes)</translation>
+        <source>Get a free API key (25 lookups a month)</source>
+        <translation>Consigue una clave de API gratis (25 consultas al mes)</translation>
     </message>
     <message>
         <source>Paste an API key first. You can get a free one at {link}.</source>
@@ -300,8 +300,8 @@
         <translation>Parcel GPS - parcelas catastrales</translation>
     </message>
     <message>
-        <source>Cadastral parcels of 29 European countries</source>
-        <translation>Parcelas catastrales de 29 países europeos</translation>
+        <source>Cadastral parcels of 25 European countries</source>
+        <translation>Parcelas catastrales de 25 países europeos</translation>
     </message>
 </context>
 </TS>

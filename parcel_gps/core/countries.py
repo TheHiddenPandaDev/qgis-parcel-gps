@@ -4,7 +4,6 @@ COUNTRY_NAMES: dict[str, str] = {
     "AT": "Austria",
     "BE": "Belgium",
     "BG": "Bulgaria",
-    "CH": "Switzerland",
     "CY": "Cyprus",
     "CZ": "Czechia",
     "DE": "Germany",
@@ -18,7 +17,6 @@ COUNTRY_NAMES: dict[str, str] = {
     "IE": "Ireland",
     "IS": "Iceland",
     "IT": "Italy",
-    "LI": "Liechtenstein",
     "LT": "Lithuania",
     "LU": "Luxembourg",
     "LV": "Latvia",
@@ -28,17 +26,18 @@ COUNTRY_NAMES: dict[str, str] = {
     "PL": "Poland",
     "PT": "Portugal",
     "PV": "Spain - Basque Country",
-    "SE": "Sweden",
+    "SE": "Sweden (farm blocks)",
     "SI": "Slovenia",
     "SK": "Slovakia",
     "UK": "United Kingdom (Scotland)",
 }
 
 FORAL_CADASTRES = frozenset({"PV", "NA"})
-COORDINATES_ONLY = frozenset({"UK", "HR"})
+PARTIAL_CADASTRES = frozenset({"SE", "UK"})
+COORDINATES_ONLY = frozenset({"UK"})
 COUNTRY_CODES = tuple(sorted(COUNTRY_NAMES, key=lambda code: COUNTRY_NAMES[code]))
 REFERENCE_COUNTRY_CODES = tuple(code for code in COUNTRY_CODES if code not in COORDINATES_ONLY)
-PUBLIC_COUNTRY_COUNT = len(COUNTRY_NAMES) - len(FORAL_CADASTRES)
+FULL_COUNTRY_COUNT = len(COUNTRY_NAMES) - len(FORAL_CADASTRES) - len(PARTIAL_CADASTRES)
 COUNTRY_ALIASES = {"GB": "UK", "EL": "GR"}
 
 

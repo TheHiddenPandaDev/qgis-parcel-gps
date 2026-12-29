@@ -1,6 +1,6 @@
 # Parcel GPS for QGIS: cadastral parcels of Europe
 
-A QGIS plugin that adds **official cadastral parcels from 29 European countries** to your map as
+A QGIS plugin that adds **official cadastral parcels from 25 European countries** to your map as
 polygons, with their reference, country, area, municipality and source. It uses the
 [Parcel GPS API](https://www.parcelgps.com/developers).
 
@@ -36,12 +36,12 @@ polygons, with their reference, country, area, municipality and source. It uses 
 
 ## Coverage
 
-29 European countries: Spain (with the Basque Country and Navarre foral cadastres), Portugal,
-France, Italy, Germany, Austria, Switzerland, Liechtenstein, Belgium, the Netherlands, Luxembourg,
-Poland, Czechia, Slovakia, Slovenia, Croatia, Bulgaria, Greece, Cyprus, Denmark, Sweden, Norway,
-Finland, Iceland, Estonia, Latvia, Lithuania, Ireland and the United Kingdom (Scotland). You can search
-by reference in 27 of them and by clicking on the map in all 29. In Croatia and the UK the API
-works by coordinates only.
+The full cadastre of 25 European countries: Spain (with the Basque Country and Navarre foral
+cadastres), Portugal, France, Italy, Germany, Austria, Belgium, the Netherlands, Luxembourg, Poland,
+Czechia, Slovakia, Slovenia, Croatia, Bulgaria, Greece, Cyprus, Denmark, Norway, Finland, Iceland,
+Estonia, Latvia, Lithuania and Ireland. You can search by reference and by clicking on the map.
+
+Partial in Sweden (farm blocks) and in the United Kingdom (Scotland, by clicking on the map only).
 
 The data comes from the official cadastre of each country. The `source` field and the panel show the
 attribution that the API returns.
@@ -61,7 +61,7 @@ downloads tiles in bulk, in line with the
 
 ## Get an API key
 
-The plugin needs a Parcel GPS API key. **The free plan gives 250 requests a month**, and failed
+The plugin needs a Parcel GPS API key. **The free plan gives 25 lookups a month**, and failed
 lookups are not charged. Paid plans start at 19 EUR a month, and there is an Enterprise plan for
 larger volumes.
 

@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import ast
 import configparser
+import importlib
 import re
 from pathlib import Path
 
@@ -53,11 +55,12 @@ def test_metadata_has_required_keys_and_matching_version():
     assert (PLUGIN_DIR / metadata["icon"]).exists()
 
 
-def test_public_wording_uses_29_countries():
+def test_public_wording_uses_25_countries():
     text = (PLUGIN_DIR / "metadata.txt").read_text(encoding="utf-8")
 
-    assert "29 European countries" in text
-    assert " 21 " not in text and " 31 " not in text
+    assert "25 European countries" in text
+    assert "25 lookups a month" in text
+    assert not any(f" {count} " in text for count in (21, 28, 29, 31, 250))
 
 
 def test_every_language_has_a_compiled_translation():
@@ -77,3 +80,12 @@ def test_qt_enums_are_fully_scoped():
         source = module.read_text(encoding="utf-8")
 
         assert UNSCOPED_ENUM.findall(source) == [], module.name
+
+
+def test_every_name_imported_from_the_core_exists():
+    for module in PLUGIN_DIR.glob("*.py"):
+        for node in ast.walk(ast.parse(module.read_text(encoding="utf-8"))):
+            if not isinstance(node, ast.ImportFrom) or not (node.module or "").startswith("core."):
+                continue
+            source = importlib.import_module(f"parcel_gps.{node.module}")
+            assert [name.name for name in node.names if not hasattr(source, name.name)] == [], module.name

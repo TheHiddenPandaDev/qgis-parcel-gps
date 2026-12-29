@@ -35,7 +35,7 @@ from qgis.PyQt.QtWidgets import (
 
 from .core.batch import BatchJob, BatchSummary, build_jobs, clean_reference
 from .core.client import DEVELOPER_PORTAL_URL
-from .core.countries import COUNTRY_CODES, PUBLIC_COUNTRY_COUNT, country_label, normalize_country
+from .core.countries import COUNTRY_CODES, FULL_COUNTRY_COUNT, country_label, normalize_country
 from .basemap import (
     BASEMAP_MARKER,
     CADASTRE_MARKER,
@@ -83,7 +83,7 @@ def error_message(error: Exception) -> str:
     kind = getattr(error, "kind", "generic")
     portal = _link("parcelgps.com/developers")
     messages = {
-        "auth": tr("The API key was rejected. Check it, or get a free key (250 requests a month) at {link}."),
+        "auth": tr("The API key was rejected. Check it, or get a free key (25 lookups a month) at {link}."),
         "forbidden": tr("This API key is not allowed to use this service. Check your plan at {link}."),
         "quota": tr("Your monthly quota is used up. Upgrade your plan or add prepaid balance at {link}."),
         "rate_limit": tr("Too many requests per minute. Wait a moment and try again."),
@@ -108,7 +108,7 @@ def error_message(error: Exception) -> str:
     detail = html.escape(str(getattr(error, "message", error)))
     if template is None:
         return tr("Unexpected error: {detail}").format(detail=detail)
-    return template.format(link=portal, count=PUBLIC_COUNTRY_COUNT, detail=detail)
+    return template.format(link=portal, count=FULL_COUNTRY_COUNT, detail=detail)
 
 
 class ParcelGpsDock(QDockWidget):
@@ -150,7 +150,7 @@ class ParcelGpsDock(QDockWidget):
         layout.addLayout(self._build_result_buttons())
         footer = self._rich_label(
             tr("Official cadastral parcels of {count} European countries through the {link} API.").format(
-                count=PUBLIC_COUNTRY_COUNT, link=_link("Parcel GPS")
+                count=FULL_COUNTRY_COUNT, link=_link("Parcel GPS")
             )
         )
         footer.setStyleSheet("color: palette(mid);")
@@ -170,7 +170,7 @@ class ParcelGpsDock(QDockWidget):
         row.addWidget(self.key_edit, 1)
         row.addWidget(save)
         layout.addLayout(row)
-        layout.addWidget(self._rich_label(_link(tr("Get a free API key (250 requests a month)"))))
+        layout.addWidget(self._rich_label(_link(tr("Get a free API key (25 lookups a month)"))))
         return box
 
     def _build_search_box(self) -> QGroupBox:

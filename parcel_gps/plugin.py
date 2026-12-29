@@ -23,7 +23,7 @@ class ParcelGpsPlugin:
     def initGui(self) -> None:
         self.action = QAction(QIcon(ICON_PATH), tr("Parcel GPS - cadastral parcels"), self.iface.mainWindow())
         self.action.setCheckable(True)
-        self.action.setToolTip(tr("Cadastral parcels of 29 European countries"))
+        self.action.setToolTip(tr("Cadastral parcels of 25 European countries"))
         self.action.toggled.connect(self._toggle_dock)
         self.iface.addWebToolBarIcon(self.action)
         self.iface.addPluginToWebMenu(MENU, self.action)
